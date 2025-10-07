@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+button{
+    height: 30px;
+    width: 130px;
+    font-size: 17px;
+    padding: 10px 20px 20px 10px;
+    border: none;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    background:#3D5C64;
+    font-weight: 600
+}
+.head{
+    height: 150px;
+    width: 100%;
+    background-color:#3D5C64;
+    align-content: center;
+}
+.head button:hover{
+    color: black;
+}
+.head a{
+    text-decoration: none;
+}
+.head h1{
+    font-size: 25px;
+    color: rgb(255, 244, 207);
+    text-align: center;
+    letter-spacing: 2px;
+
+}
+#view{
+    padding-top: 20px;
+    height: 360px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center; 
+}
+
+#view .card{
+    height: 300px;
+    width: 410px;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    padding: 10px;
+    border: 1px solid rgb(108, 205, 229);
+    
+}
+.card button{
+    height: 40px;
+    font-size: 15px;
+    font-weight:500;
+    text-align: center;
+    background:   #366672;
+    color: white;
+    cursor: pointer;
+    border: none;
+    margin-left: 7rem;
+    padding : 10px 20px 10px 20px;
+  
+}
+
+#view  .card img{
+    height: 200px;
+    width: 100%;
+    align-items: center;
+}
+#view .card:hover{
+    box-shadow: 0px 3px 3px rgb(138, 172, 185);
+}
+#view h2{
+    font-size: 20px;
+    color: rgb(153, 99, 241);
+    text-align: center;
+}
+#buynow{
+    position: relative;
+    top: -40px;
+}
+#buynow:hover{
+    background-color: rgb(12, 12, 12);
+}
+div{
+    height: 60px;
+    background-color: #ffffff;
+}
+.footer{
+    padding: 30px;
+    height: 40px;
+    background-color: #3D5C64;
+    display: flex;
+    justify-content:space-between;
+    color: white;
+}
+.link a{ 
+    padding-left: 10px;
+    padding-right: 5px;
+    color: rgb(255, 255, 255);
+}

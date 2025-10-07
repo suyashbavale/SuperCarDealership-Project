@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.head{
+    background-color: #3D5C64;
+}
+.head button{
+    height: 10px;
+    width: 150px;
+    font-size: 15px;
+    padding: 30px 40px 0px 10px;
+    border: none;
+    cursor: pointer;
+    color:whitesmoke;
+    font-weight: 600;
+    background: none;
+    
+}
+.head button:hover{
+    color: rgb(10, 10, 10);
+}
+
+.visit{
+    
+    width: 100%;
+    background-color:  #73c3f1;
+}
+.visit h1{
+    padding: 3rem 6rem 2rem 6rem;
+    font-size: 23px;
+    text-align: center;
+    color: beige;
+    background-color: #3D5C64;
+}
+.visit img{
+    height: 500px;
+    width: 100%;
+}
+.loc{
+    padding: 4rem 13rem 2rem 13rem;  
+}
+
+.loc iframe{
+    width: 69rem;
+    height: 300px;
+}
+.time{
+    padding: 1rem 13rem 2rem 13rem;
+}
+.time h2{
+    padding: 7px 0 20px 0;
+}
+.time p{
+    padding: 1px;
+}
+
+.inquire{
+    padding: 0rem 13rem 2rem 13rem;  
+}
+.inquire h2{
+    padding-bottom: 10px;
+}
+.inquire p{
+    padding-top: 10px;
+}
+
+
+  .footer{
+    padding: 30px;
+    height: 40px;
+    background-color: #3D5C64;
+    display: flex;
+    justify-content:space-between;
+    color: white;
+}
+.link a{ 
+    padding-left: 10px;
+    padding-right: 5px;
+    color: rgb(255, 255, 255);
+}
